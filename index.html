@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wlt6eqd0yj");
+</script>
+<title>NeuroCharge Medical Devices — Objective ADHD Triage</title>
+<meta name="description" content="Objective physiological triage for NHS ADHD assessment pathways. HRV and EDA biometric capture, deployable at community pharmacy level, complementing NICE NG87.">
+<link rel="canonical" href="https://neurochargemedical.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NeuroCharge Medical Devices">
+<meta property="og:url" content="https://neurochargemedical.com/">
+<meta property="og:title" content="NeuroCharge Medical Devices — Objective ADHD Triage">
+<meta property="og:description" content="Objective physiological triage for NHS ADHD assessment pathways. HRV and EDA biometric capture, deployable at community pharmacy level.">
+<meta property="og:image" content="https://neurochargemedical.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NeuroCharge Medical Devices — Objective physiological triage for NHS ADHD assessment pathways.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NeuroCharge Medical Devices — Objective ADHD Triage">
+<meta name="twitter:description" content="Objective physiological triage for NHS ADHD assessment pathways. HRV and EDA biometric capture, deployable at community pharmacy level.">
+<meta name="twitter:image" content="https://neurochargemedical.com/og-image.png">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --white: #FAFAF8;
+    --black: #0A0A0A;
+    --navy: #0D1B2A;
+    --teal: #007A6E;
+    --teal-light: #00A896;
+    --warm: #F5F0E8;
+    --border: #E0DDD6;
+    --muted: #6B6B6B;
+    --text: #2A2A2A;
+    --accent: #C8472A;
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--white);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(250, 250, 248, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 48px;
+    height: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .nav-logo-mark {
+    width: 28px;
+    height: 28px;
+    background: var(--teal);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-logo-mark svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: white;
+    stroke-width: 2;
+  }
+
+  .nav-logo-text {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--navy);
+    letter-spacing: -0.02em;
+  }
+
+  .nav-logo-text span {
+    font-weight: 300;
+    color: var(--muted);
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.01em;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--navy); }
+
+  .nav-cta {
+    background: var(--teal) !important;
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 4px;
+    font-weight: 500 !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover { background: var(--navy) !important; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    padding: 120px 48px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: var(--navy);
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(rgba(0,168,150,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,168,150,0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0,168,150,0.1);
+    border: 1px solid rgba(0,168,150,0.2);
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin-bottom: 32px;
+    opacity: 0;
+    animation: fade-up 0.8s ease 0.2s forwards;
+  }
+
+  .hero-badge-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--teal-light);
+    border-radius: 50%;
+    animation: pulse-dot 2s ease infinite;
+  }
+
+  .hero-badge span {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--teal-light);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .hero-left {
+    position: relative;
+    z-index: 1;
+    opacity: 0;
+    animation: fade-up 0.8s ease 0.3s forwards;
+  }
+
+  .hero-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--white);
+    margin-bottom: 24px;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--teal-light);
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    line-height: 1.7;
+    color: rgba(250,250,248,0.65);
+    margin-bottom: 48px;
+    max-width: 480px;
+    font-weight: 300;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--teal);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+  }
+
+  .btn-primary:hover { background: var(--teal-light); }
+
+  .btn-secondary {
+    background: transparent;
+    color: rgba(250,250,248,0.8);
+    padding: 14px 28px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 400;
+    text-decoration: none;
+    border: 1px solid rgba(250,250,248,0.15);
+    transition: all 0.2s;
+  }
+
+  .btn-secondary:hover {
+    border-color: rgba(250,250,248,0.4);
+    color: white;
+  }
+
+  /* ECG Visual */
+  .hero-right {
+    position: relative;
+    z-index: 1;
+    opacity: 0;
+    animation: fade-up 0.8s ease 0.5s forwards;
+  }
+
+  .ecg-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 32px;
+    backdrop-filter: blur(8px);
+  }
+
+  .ecg-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+
+  .ecg-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--teal-light);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .ecg-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: rgba(250,250,248,0.4);
+  }
+
+  .ecg-status-dot {
+    width: 5px;
+    height: 5px;
+    background: var(--teal-light);
+    border-radius: 50%;
+    animation: pulse-dot 1.5s ease infinite;
+  }
+
+  .ecg-svg {
+    width: 100%;
+    height: 80px;
+    margin-bottom: 24px;
+  }
+
+  .ecg-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .ecg-metric {
+    text-align: center;
+    padding: 16px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .ecg-metric-val {
+    font-family: 'Instrument Serif', serif;
+    font-size: 28px;
+    color: var(--white);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .ecg-metric-val span {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--teal-light);
+  }
+
+  .ecg-metric-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    color: rgba(250,250,248,0.35);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .ecg-footer {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .ecg-footer-text {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: rgba(250,250,248,0.3);
+    letter-spacing: 0.1em;
+  }
+
+  .ecg-tag {
+    background: rgba(0,168,150,0.12);
+    border: 1px solid rgba(0,168,150,0.2);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    color: var(--teal-light);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* CREDENTIALS BAR */
+  .credentials {
+    background: var(--warm);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 48px;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    overflow-x: auto;
+  }
+
+  .cred-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .cred-divider {
+    width: 1px;
+    height: 24px;
+    background: var(--border);
+    flex-shrink: 0;
+  }
+
+  .cred-items {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .cred-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+  }
+
+  .cred-item-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--teal);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .cred-item-text {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--navy);
+    letter-spacing: 0.01em;
+  }
+
+  /* PROBLEM */
+  .section {
+    padding: 120px 48px;
+  }
+
+  .section-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: var(--teal);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--navy);
+    margin-bottom: 24px;
+  }
+
+  .section-title em { font-style: italic; color: var(--teal); }
+
+  /* Stats */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    margin-top: 64px;
+    background: var(--border);
+  }
+
+  .stat-card {
+    background: var(--white);
+    padding: 40px 32px;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.2s;
+  }
+
+  .stat-card:hover { background: var(--warm); }
+
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--teal);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+    transform-origin: left;
+  }
+
+  .stat-card:hover::before { transform: scaleX(1); }
+
+  .stat-num {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(36px, 4vw, 56px);
+    font-weight: 400;
+    color: var(--navy);
+    line-height: 1;
+    margin-bottom: 8px;
+    letter-spacing: -0.02em;
+  }
+
+  .stat-num span { color: var(--teal); }
+
+  .stat-label {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+    font-weight: 300;
+  }
+
+  /* HOW IT WORKS */
+  .how-section {
+    padding: 120px 48px;
+    background: var(--navy);
+  }
+
+  .how-section .section-tag { color: var(--teal-light); }
+  .how-section .section-title { color: var(--white); }
+  .how-section .section-title em { color: var(--teal-light); }
+
+  .how-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 64px;
+    background: rgba(255,255,255,0.05);
+  }
+
+  .how-card {
+    background: var(--navy);
+    padding: 48px 40px;
+    position: relative;
+    border: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .how-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--teal-light);
+    letter-spacing: 0.2em;
+    margin-bottom: 24px;
+    opacity: 0.6;
+  }
+
+  .how-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(0,168,150,0.1);
+    border: 1px solid rgba(0,168,150,0.15);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .how-icon svg {
+    width: 22px;
+    height: 22px;
+    stroke: var(--teal-light);
+    fill: none;
+    stroke-width: 1.5;
+  }
+
+  .how-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 12px;
+    letter-spacing: -0.01em;
+  }
+
+  .how-desc {
+    font-size: 14px;
+    color: rgba(250,250,248,0.5);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* REGULATORY */
+  .reg-section {
+    padding: 120px 48px;
+    background: var(--warm);
+  }
+
+  .reg-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+    margin-top: 64px;
+  }
+
+  .reg-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .reg-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 20px 24px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: border-color 0.2s;
+  }
+
+  .reg-item:hover { border-color: var(--teal); }
+
+  .reg-item-icon {
+    width: 36px;
+    height: 36px;
+    background: rgba(0,122,110,0.08);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .reg-item-icon svg {
+    width: 18px;
+    height: 18px;
+    stroke: var(--teal);
+    fill: none;
+    stroke-width: 1.5;
+  }
+
+  .reg-item-content h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .reg-item-content p {
+    font-size: 12px;
+    color: var(--muted);
+    font-family: 'DM Mono', monospace;
+    font-weight: 300;
+  }
+
+  .reg-right h3 {
+    font-family: 'Instrument Serif', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--navy);
+    line-height: 1.3;
+    margin-bottom: 20px;
+    letter---spacing: -0.01em;
+  }
+
+  .reg-right p {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.8;
+    font-weight: 300;
+    margin-bottom: 32px;
+  }
+
+  .stage-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0,122,110,0.08);
+    border: 1px solid rgba(0,122,110,0.15);
+    padding: 10px 16px;
+    border-radius: 6px;
+  }
+
+  .stage-badge span {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--teal);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  /* ECOSYSTEM */
+  .ecosystem-section {
+    padding: 120px 48px;
+  }
+
+  .ecosystem-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 64px;
+  }
+
+  .eco-card {
+    padding: 40px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .eco-card:hover {
+    border-color: var(--teal);
+    background: var(--warm);
+  }
+
+  .eco-card-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--teal);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .eco-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 12px;
+    letter-spacing: -0.01em;
+  }
+
+  .eco-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  .eco-card-status {
+    margin-top: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+
+  .eco-card-status-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+  }
+
+  .dot-active { background: var(--teal); }
+  .dot-progress { background: #F59E0B; }
+
+  /* CTA */
+  .cta-section {
+    padding: 120px 48px;
+    background: var(--navy);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(rgba(0,168,150,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,168,150,0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .cta-section h2 {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(32px, 5vw, 60px);
+    font-weight: 400;
+    color: var(--white);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    position: relative;
+  }
+
+  .cta-section h2 em { font-style: italic; color: var(--teal-light); }
+
+  .cta-section p {
+    font-size: 16px;
+    color: rgba(250,250,248,0.55);
+    margin-bottom: 48px;
+    font-weight: 300;
+    position: relative;
+  }
+
+  .cta-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: relative;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 40px 48px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-left {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .footer-logo {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+    letter-spacing: -0.01em;
+  }
+
+  .footer-reg {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+
+  .footer-right {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+    text-align: right;
+  }
+
+  /* Animations */
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes pulse-dot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.6); }
+  }
+
+  @keyframes ecg-draw {
+    from { stroke-dashoffset: 1000; }
+    to { stroke-dashoffset: 0; }
+  }
+
+  .ecg-path {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    animation: ecg-draw 2s ease 1s forwards;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: all 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Mobile */
+  /* Mobile nav */
+  .nav-hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 4px;
+    background: none;
+    border: none;
+  }
+  .nav-hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--navy);
+    border-radius: 2px;
+    transition: all 0.2s;
+  }
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: rgba(250,250,248,0.98);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 24px 24px;
+    z-index: 99;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-size: 15px;
+    color: var(--text);
+    text-decoration: none;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+    font-weight: 400;
+  }
+  .mobile-menu a:last-child { border-bottom: none; font-weight: 500; color: var(--teal); }
+
+  @media (max-width: 768px) {
+    nav { padding: 0 24px; }
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .hero { grid-template-columns: 1fr; padding: 100px 24px 60px; gap: 48px; }
+    .section { padding: 80px 24px; }
+    .how-section { padding: 80px 24px; }
+    .reg-section { padding: 80px 24px; }
+    .ecosystem-section { padding: 80px 24px; }
+    .cta-section { padding: 80px 24px; }
+    footer { padding: 32px 24px; flex-direction: column; text-align: center; }
+    .footer-right { text-align: center; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .how-grid { grid-template-columns: 1fr; }
+    .reg-grid { grid-template-columns: 1fr; gap: 40px; }
+    .ecosystem-grid { grid-template-columns: 1fr; }
+    .credentials { padding: 16px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">
+    <div class="nav-logo-mark">
+      <svg viewBox="0 0 16 16">
+        <polyline points="0,8 3,8 4,4 5,12 6,6 7,10 8,8 16,8"/>
+      </svg>
+    </div>
+    <div class="nav-logo-text">NeuroCharge <span>Medical Devices</span></div>
+  </div>
+  <div class="nav-links">
+    <a href="#problem">The Problem</a>
+    <a href="#how">How It Works</a>
+    <a href="#regulatory">Regulatory</a>
+    <a href="#ecosystem">Ecosystem</a>
+    <a href="#contact" class="nav-cta">Get in Touch</a>
+  </div>
+  <button class="nav-hamburger" onclick="toggleMobileMenu()" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#problem" onclick="closeMobileMenu()">The Problem</a>
+  <a href="#how" onclick="closeMobileMenu()">How It Works</a>
+  <a href="#regulatory" onclick="closeMobileMenu()">Regulatory</a>
+  <a href="#ecosystem" onclick="closeMobileMenu()">Ecosystem</a>
+  <a href="#contact" onclick="closeMobileMenu()">Get in Touch →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      <span>SCALE Programme — Health Innovation East</span>
+    </div>
+    <h1 class="hero-title">
+      Objective physiological<br>triage for <em>NHS ADHD</em><br>assessment pathways.
+    </h1>
+    <p class="hero-sub">
+      NeuroCharge combines HRV and EDA biometric capture to provide clinicians with objective physiological data at the triage stage — deployable at community pharmacy level, complementing NICE NG87.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Get in touch</a>
+      <a href="#how" class="btn-secondary">See How It Works</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="ecg-card">
+      <div class="ecg-header">
+        <span class="ecg-label">Live Physiological Capture</span>
+        <div class="ecg-status">
+          <div class="ecg-status-dot"></div>
+          <span>MONITORING</span>
+        </div>
+      </div>
+
+      <svg class="ecg-svg" viewBox="0 0 400 80" preserveAspectRatio="none">
+        <polyline class="ecg-path"
+          points="0,40 40,40 50,40 60,10 65,70 70,20 75,60 80,40 120,40 130,40 140,5 150,75 160,40 200,40 210,40 220,15 225,65 230,25 235,55 240,40 280,40 290,40 300,8 310,72 320,40 360,40 370,40 380,12 390,68 400,40"
+          fill="none" stroke="#00A896" stroke-width="1.5" stroke-linejoin="round"/>
+      </svg>
+
+      <div class="ecg-metrics">
+        <div class="ecg-metric">
+          <div class="ecg-metric-val">HRV <span>↑</span></div>
+          <div class="ecg-metric-label">Directional</div>
+        </div>
+        <div class="ecg-metric">
+          <div class="ecg-metric-val">EDA <span>~</span></div>
+          <div class="ecg-metric-label">Electrodermal</div>
+        </div>
+        <div class="ecg-metric">
+          <div class="ecg-metric-val">Short <span>scan</span></div>
+          <div class="ecg-metric-label">Duration TBD</div>
+        </div>
+      </div>
+
+      <div class="ecg-footer">
+        <span class="ecg-footer-text">Pharmacy-deployable · Non-invasive · Asynchronous review</span>
+        <span class="ecg-tag">Targeting MHRA Class IIa</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<div class="credentials">
+  <span class="cred-label">Programmes and standards</span>
+  <div class="cred-divider"></div>
+  <div class="cred-items">
+    <div class="cred-item">
+      <div class="cred-item-dot"></div>
+      <span class="cred-item-text">SCALE Programme — Health Innovation East</span>
+    </div>
+    <div class="cred-item">
+      <div class="cred-item-dot"></div>
+      <span class="cred-item-text">Cambridge Judge Business School Demo Day 2026</span>
+    </div>
+    <div class="cred-item">
+      <div class="cred-item-dot"></div>
+      <span class="cred-item-text">Designed to complement NICE NG87</span>
+    </div>
+    <div class="cred-item">
+      <div class="cred-item-dot"></div>
+      <span class="cred-item-text">Informed by ADHD Taskforce Recommendation 10</span>
+    </div>
+    <div class="cred-item">
+      <div class="cred-item-dot"></div>
+      <span class="cred-item-text">Working towards DCB0129</span>
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section class="section" id="problem">
+  <div class="reveal">
+    <div class="section-tag">The Challenge</div>
+    <h2 class="section-title">ADHD assessment waits in England<br>are a <em>growing clinical and system challenge.</em></h2>
+    <p style="font-size: 16px; color: var(--muted); max-width: 560px; line-height: 1.8; font-weight: 300;">Triage relies mainly on subjective information such as clinical interview, questionnaires and informant reports. Clinicians often have little objective physiological information at first contact.</p>
+  </div>
+
+  <div class="stats-grid reveal">
+    <div class="stat-card">
+      <div class="stat-num">562,000</div>
+      <div class="stat-label">open ADHD referrals in England, December 2025 (NHS England management information, via Carnall Farrar)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">10-15<span>yr</span></div>
+      <div class="stat-label">waits reported in some areas (NHS England ADHD Taskforce)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">61.6<span>%</span></div>
+      <div class="stat-label">of adults waiting for an ADHD assessment had waited over a year, December 2025 (NHS England management information, via Carnall Farrar)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">~10<span>%</span></div>
+      <div class="stat-label">of ADHD referrals are seen within 13 weeks, December 2025 (NHS England management information, via Carnall Farrar)</div>
+    </div>
+  </div>
+  <p style="margin-top: 24px; font-size: 13px; color: var(--muted); max-width: 560px; line-height: 1.8; font-weight: 300;">Figures are NHS England management information and may change; official statistics status is targeted for 2026/27.</p>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section" id="how">
+  <div class="reveal">
+    <div class="section-tag">The Intervention</div>
+    <h2 class="section-title">A pharmacy-based scan.<br><em>Objective data.</em> Asynchronous review.</h2>
+  </div>
+
+  <div class="how-grid reveal">
+    <div class="how-card">
+      <div class="how-num">01</div>
+      <div class="how-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3 class="how-title">Patient Presents at Pharmacy</h3>
+      <p class="how-desc">A patient in the ADHD referral pathway has a short scan with trained pharmacy staff, placing their palm on the pad. Staff training to be defined.</p>
+    </div>
+    <div class="how-card">
+      <div class="how-num">02</div>
+      <div class="how-icon">
+        <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <h3 class="how-title">Physiological Capture</h3>
+      <p class="how-desc">HRV captured via MAX30102 optical sensor. EDA captured via gold cup electrodes at thenar and hypothenar pads. Short-duration static capture. Non-invasive. Optimal duration to be determined through feasibility study.</p>
+    </div>
+    <div class="how-card">
+      <div class="how-num">03</div>
+      <div class="how-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <h3 class="how-title">Asynchronous Clinical Review</h3>
+      <p class="how-desc">Physiological data uploads to a remote clinician dashboard. Reviewed asynchronously as one additional data point alongside existing assessment. Effect on clinician time to be tested in feasibility.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REGULATORY -->
+<section class="reg-section" id="regulatory">
+  <div class="reveal">
+    <div class="section-tag">Regulatory Pathway</div>
+    <h2 class="section-title">Built for the <em>NHS pathway.</em><br>From day one.</h2>
+  </div>
+
+  <div class="reg-grid">
+    <div class="reg-list reveal">
+      <div class="reg-item">
+        <div class="reg-item-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <div class="reg-item-content">
+          <h4>NC-IUS-001 — Intended Use Statement</h4>
+          <p>v0.1 DRAFT · DCB0129 framework in progress</p>
+        </div>
+      </div>
+      <div class="reg-item">
+        <div class="reg-item-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <div class="reg-item-content">
+          <h4>NC-HL-001 — Hazard Log</h4>
+          <p>8 hazards documented · awaiting Clinical Safety Officer review</p>
+        </div>
+      </div>
+      <div class="reg-item">
+        <div class="reg-item-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <div class="reg-item-content">
+          <h4>NC-CRMP-001 — Clinical Risk Management Plan</h4>
+          <p>MAUDE review completed 5 April 2026</p>
+        </div>
+      </div>
+      <div class="reg-item">
+        <div class="reg-item-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <div class="reg-item-content">
+          <h4>Data protection</h4>
+          <p>Privacy notice drafted · DPIA required before any patient data</p>
+        </div>
+      </div>
+      <div class="reg-item">
+        <div class="reg-item-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <div class="reg-item-content">
+          <h4>Clinical Safety Officer</h4>
+          <p>Appointment pending · Required before feasibility study</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="reg-right reveal">
+      <h3>Targeting MHRA Class IIa classification with UKCA marking.</h3>
+      <p>NeuroCharge is being designed with the UK regulatory pathway in mind, including sensor selection and data architecture, targeting MHRA Class IIa.</p>
+      <p>ISO 13485 QMS framework in progress. IEC 60601-1 electrical safety standards — target compliance. HRA ethical approval process to be initiated before any clinical feasibility study.</p>
+      <div class="stage-badge">
+        <div class="cred-item-dot"></div>
+        <span>Early Feasibility Stage — TRL 4</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ECOSYSTEM -->
+<section class="ecosystem-section" id="ecosystem">
+  <div class="reveal">
+    <div class="section-tag">The Ecosystem</div>
+    <h2 class="section-title">NeuroCharge is the <em>clinical layer</em><br>of a complete ecosystem.</h2>
+    <p style="font-size: 16px; color: var(--muted); max-width: 520px; line-height: 1.8; font-weight: 300; margin-top: 16px;">Each product addresses a different moment in the neurodivergent experience — from diagnosis to daily functioning.</p>
+  </div>
+
+  <div class="ecosystem-grid reveal">
+    <div class="eco-card">
+      <div class="eco-card-tag">Clinical Layer</div>
+      <h3>NeuroCharge</h3>
+      <p>Non-invasive HRV + EDA physiological triage device for NHS ADHD assessment pathways. Pharmacy-deployable. MHRA Class IIa target.</p>
+      <div class="eco-card-status">
+        <div class="eco-card-status-dot dot-progress"></div>
+        Early Feasibility · TRL 4
+      </div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-card-tag">Intelligence Layer</div>
+      <h3>Neou</h3>
+      <p>Autonomous AI agent — a Prosthetic Prefrontal Cortex. Monitors executive function and acts on behalf of the user when they can't. First paying customer secured.</p>
+      <div class="eco-card-status">
+        <div class="eco-card-status-dot dot-active"></div>
+        Live · Founding members open
+      </div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-card-tag">Intervention Layer</div>
+      <h3>Rezen8</h3>
+      <p>Wearable prototype exploring bilateral haptic cues and paced-breathing for freeze states. Early research, not a clinical claim.</p>
+      <div class="eco-card-status">
+        <div class="eco-card-status-dot dot-progress"></div>
+        Hardware Prototyping
+      </div>
+    </div>
+    <div class="eco-card">
+      <div class="eco-card-tag">Advocacy Layer</div>
+      <h3>NeuroAdvocate</h3>
+      <p>Self-advocacy toolkit for late-diagnosed neurodivergent adults. Accommodation passports, AI advocacy letters, and workplace rights navigation.</p>
+      <div class="eco-card-status">
+        <div class="eco-card-status-dot dot-progress"></div>
+        Built · Pre-launch
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <h2 class="reveal">Ready to explore<br><em>early collaboration?</em></h2>
+  <p class="reveal">We are engaging clinicians, NHS partners, and strategic advisors. If you're working in ADHD assessment, community pharmacy, or health innovation — we'd like to hear from you. We're looking for clinical advisers, NHS pilot partners and community pharmacists.</p>
+  <div class="cta-buttons reveal">
+    <a href="mailto:ao@neurochargemedical.com" class="btn-primary">Contact Amal Omar</a>
+    <a href="https://getneou.com" class="btn-secondary" target="_blank">Explore Neou →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">
+    <span class="footer-logo">NeuroCharge Medical Devices Limited</span>
+    <span class="footer-reg">Company No. 15454723 · Birmingham, UK</span>
+  </div>
+  <div class="footer-right">
+    <div>ao@neurochargemedical.com</div>
+    <div style="margin-top: 4px;">© 2026 · Early Feasibility Stage · Not approved for clinical use</div>
+    <div style="margin-top: 10px; display: flex; gap: 20px; justify-content: flex-end; flex-wrap: wrap;">
+      <a href="https://neurochargemedical.com/privacy" style="font-family: 'DM Mono', monospace; font-size: 10px; color: var(--muted); text-decoration: none; letter-spacing: 0.08em;">Privacy Policy</a>
+      <a href="https://neurochargemedical.com/terms" style="font-family: 'DM Mono', monospace; font-size: 10px; color: var(--muted); text-decoration: none; letter-spacing: 0.08em;">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => observer.observe(r));
+
+  function toggleMobileMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  function closeMobileMenu() {
+    document.getElementById('mobileMenu').classList.remove('open');
+  }
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', function(e) {
+    const menu = document.getElementById('mobileMenu');
+    const hamburger = document.querySelector('.nav-hamburger');
+    if (!menu.contains(e.target) && !hamburger.contains(e.target)) {
+      menu.classList.remove('open');
+    }
+  });
+</script>
+
+</body>
+</html>
+
