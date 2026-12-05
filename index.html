@@ -3,12 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script type="text/javascript">
+<script>
+  // Microsoft Clarity loads only after the visitor accepts analytics cookies.
+  function ncLoadClarity(){
+    if (window.clarity) return;
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "wlt6eqd0yj");
+  }
+  try { if (localStorage.getItem('nc-cookie-consent') === 'accepted') ncLoadClarity(); } catch(e) {}
 </script>
 <title>NeuroCharge Medical Devices — Objective ADHD Triage</title>
 <meta name="description" content="Objective physiological triage for NHS ADHD assessment pathways. HRV and EDA biometric capture, deployable at community pharmacy level, complementing NICE NG87.">
@@ -795,6 +800,16 @@
     position: relative;
   }
 
+
+  /* COOKIE BANNER */
+  .cookie-banner{position:fixed;left:24px;right:24px;bottom:24px;max-width:560px;margin-left:auto;background:var(--navy);color:var(--white);border-radius:8px;padding:20px 22px;border:1px solid rgba(0,168,150,.55);box-shadow:0 12px 40px rgba(0,0,0,.35);z-index:200;display:none;font-size:14px;line-height:1.6}
+  .cookie-banner.show{display:block}
+  .cookie-banner a{color:var(--teal-light)}
+  .cookie-actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+  .cookie-actions button{font-family:'DM Sans',sans-serif;font-size:14px;padding:10px 20px;border-radius:4px;cursor:pointer;border:1px solid rgba(250,250,248,.3);background:transparent;color:var(--white)}
+  .cookie-actions button.accept{background:var(--teal);border-color:var(--teal)}
+  .cookie-actions button:hover{border-color:var(--white)}
+
   /* FOOTER */
   footer {
     padding: 40px 48px;
@@ -1248,6 +1263,7 @@
     <div style="margin-top: 10px; display: flex; gap: 20px; justify-content: flex-end; flex-wrap: wrap;">
       <a href="/privacy" style="font-family: 'DM Mono', monospace; font-size: 10px; color: var(--muted); text-decoration: none; letter-spacing: 0.08em;">Privacy Policy</a>
       <a href="/terms" style="font-family: 'DM Mono', monospace; font-size: 10px; color: var(--muted); text-decoration: none; letter-spacing: 0.08em;">Terms of Use</a>
+      <a href="#" onclick="ncShowCookieBanner();return false;" style="font-family: 'DM Mono', monospace; font-size: 10px; color: var(--muted); text-decoration: none; letter-spacing: 0.08em;">Cookie Settings</a>
     </div>
   </div>
 </footer>
@@ -1277,6 +1293,32 @@
   });
 </script>
 
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  We’d like to use analytics cookies (Microsoft Clarity) to see how visitors use this site, so we can improve it. They’re only set if you accept. <a href="/privacy">Privacy Policy</a>
+  <div class="cookie-actions">
+    <button class="accept" onclick="ncSetConsent('accepted')">Accept</button>
+    <button onclick="ncSetConsent('declined')">Decline</button>
+  </div>
+</div>
+<script>
+  function ncShowCookieBanner(){ document.getElementById('cookie-banner').classList.add('show'); }
+  function ncSetConsent(choice){
+    var prev = null;
+    try { prev = localStorage.getItem('nc-cookie-consent'); localStorage.setItem('nc-cookie-consent', choice); } catch(e) {}
+    document.getElementById('cookie-banner').classList.remove('show');
+    if (choice === 'accepted') { ncLoadClarity(); }
+    else if (prev === 'accepted') {
+      // Withdrawing consent: clear Clarity cookies and reload without it.
+      ['_clck','_clsk','CLID','ANONCHK','MR','MUID','SM'].forEach(function(n){
+        document.cookie = n+'=; Max-Age=0; path=/';
+        document.cookie = n+'=; Max-Age=0; path=/; domain=.neurochargemedical.com';
+      });
+      location.reload();
+    }
+  }
+  try { if (!localStorage.getItem('nc-cookie-consent')) ncShowCookieBanner(); } catch(e) { ncShowCookieBanner(); }
+</script>
 </body>
 </html>
 
